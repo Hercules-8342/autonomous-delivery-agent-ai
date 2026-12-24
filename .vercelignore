@@ -1,0 +1,15 @@
+.aistudio/
+public/assets/aistudio/
+report/
+*.pdf
+*.docx
+~$*
+GEMINI.md
+.env*
+!.env.example
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.git/
