@@ -1,0 +1,4 @@
+memory_limit,ids_found,ids_cost,ids_peak_memory,ids_reason,astar_found,astar_cost,astar_peak_memory,astar_reason,stamp
+40,False,,26,node_limit,False,,42,memory_limit,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-MEMORY"
+79,False,,26,node_limit,False,,83,memory_limit,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-MEMORY"
+140,False,,26,node_limit,True,39.0,122,goal,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-MEMORY"

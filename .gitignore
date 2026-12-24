@@ -1,0 +1,21 @@
+node_modules/
+build/
+dist/
+coverage/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Local / private / AI Studio / academic report files
+.aistudio/
+public/assets/aistudio/
+report/
+*.pdf
+*.docx
+~$*
+GEMINI.md

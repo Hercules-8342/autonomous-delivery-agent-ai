@@ -1,0 +1,6 @@
+{
+  "name": "CS-370 Search Lab",
+  "description": "Minimal interactive AI search workbench for CS-370 OEL featuring from-scratch BFS, UCS, DLS, IDS, Greedy, and A*, custom admissible heuristics, 95% CI benchmarks, and Python export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

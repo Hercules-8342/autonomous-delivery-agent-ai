@@ -1,0 +1,5 @@
+heuristic,solved,cost,steps,nodes_expanded,runtime_ms,peak_memory,stamp
+Custom Heuristic (HK-TC),False,,0,66580,1590.802,76898,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BASELINES"
+Baseline 2: Farthest Undelivered Stop,False,,0,80000,847.79,86014,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BASELINES"
+Baseline 1: Cheapest-Scaled Manhattan,False,,0,80000,795.934,85339,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BASELINES"
+Uninformed Baseline: UCS (h = 0),False,,0,80000,734.49,84988,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BASELINES"

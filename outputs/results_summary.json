@@ -1,0 +1,343 @@
+{
+  "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | RESULTS-SUMMARY",
+  "members": [
+    {
+      "name": "Author 1",
+      "cms_id": "000001"
+    },
+    {
+      "name": "Author 2",
+      "cms_id": "000002"
+    }
+  ],
+  "seed": 1756574743,
+  "instance": {
+    "rows": 20,
+    "cols": 20,
+    "depot": [
+      1,
+      2
+    ],
+    "stops": [
+      [
+        1,
+        9
+      ],
+      [
+        8,
+        15
+      ],
+      [
+        18,
+        12
+      ],
+      [
+        4,
+        18
+      ]
+    ],
+    "chargers": [
+      [
+        0,
+        0
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        14
+      ]
+    ],
+    "assigned_twists": [
+      "fuel_charging",
+      "rush_hour"
+    ],
+    "third_twist": "cold_chain",
+    "semester_project": {
+      "rival_start": [
+        0,
+        11
+      ],
+      "rival_speed": 0.94,
+      "slip_probability": 0.16
+    }
+  },
+  "part_a_benchmark": {
+    "grid_size": 200,
+    "iterations": 35,
+    "numpy_ms": 4.71,
+    "python_loop_ms": 223.79,
+    "speedup": 47.48,
+    "checksum_match": true,
+    "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | PART-A-NUMPY-TIMING"
+  },
+  "reflex_failure": {
+    "failed": true,
+    "reason": "fuel_depleted",
+    "steps_taken": 28,
+    "stops_visited": 3,
+    "total_stops": 4,
+    "explanation": "Simple reflex agent ran out of fuel at (8, 15) after 28 steps (3/4 stops delivered) because a stateless percept-action rule cannot plan detours to a charging station.",
+    "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | REFLEX-SIM"
+  },
+  "consistency": {
+    "heuristic": "custom",
+    "states_visited": 5000,
+    "edges_checked": 16821,
+    "violations": 0,
+    "is_consistent": true,
+    "max_violation_delta": 0.0,
+    "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | CONSISTENCY-CUSTOM"
+  },
+  "primary_astar": {
+    "found": false,
+    "cost": Infinity,
+    "steps": 0,
+    "nodes_expanded": 66580,
+    "peak_memory": 76898,
+    "runtime_ms": 669.816
+  },
+  "primary_greedy": {
+    "found": false,
+    "cost": Infinity,
+    "steps": 0,
+    "nodes_expanded": 40000,
+    "peak_memory": 49080,
+    "runtime_ms": 325.996
+  },
+  "baselines": [
+    {
+      "heuristic": "Custom Heuristic (HK-TC)",
+      "solved": false,
+      "cost": null,
+      "steps": 0,
+      "nodes_expanded": 66580,
+      "runtime_ms": 1590.802,
+      "peak_memory": 76898,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BASELINES"
+    },
+    {
+      "heuristic": "Baseline 2: Farthest Undelivered Stop",
+      "solved": false,
+      "cost": null,
+      "steps": 0,
+      "nodes_expanded": 80000,
+      "runtime_ms": 847.79,
+      "peak_memory": 86014,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BASELINES"
+    },
+    {
+      "heuristic": "Baseline 1: Cheapest-Scaled Manhattan",
+      "solved": false,
+      "cost": null,
+      "steps": 0,
+      "nodes_expanded": 80000,
+      "runtime_ms": 795.934,
+      "peak_memory": 85339,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BASELINES"
+    },
+    {
+      "heuristic": "Uninformed Baseline: UCS (h = 0)",
+      "solved": false,
+      "cost": null,
+      "steps": 0,
+      "nodes_expanded": 80000,
+      "runtime_ms": 734.49,
+      "peak_memory": 84988,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BASELINES"
+    }
+  ],
+  "inadmissible_case": {
+    "seed": 1756575756,
+    "optimal_cost": 259.5,
+    "inadmissible_cost": 278.0,
+    "cost_delta": 18.5,
+    "gap_pct": 7.13,
+    "optimal_nodes": 22954,
+    "inadmissible_nodes": 520,
+    "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756575756 | CFG-680DFA | EXP-INADMISSIBLE"
+  },
+  "memory_comparison": [
+    {
+      "memory_limit": 40,
+      "ids_found": false,
+      "ids_cost": null,
+      "ids_peak_memory": 26,
+      "ids_reason": "node_limit",
+      "astar_found": false,
+      "astar_cost": null,
+      "astar_peak_memory": 42,
+      "astar_reason": "memory_limit",
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-MEMORY"
+    },
+    {
+      "memory_limit": 79,
+      "ids_found": false,
+      "ids_cost": null,
+      "ids_peak_memory": 26,
+      "ids_reason": "node_limit",
+      "astar_found": false,
+      "astar_cost": null,
+      "astar_peak_memory": 83,
+      "astar_reason": "memory_limit",
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-MEMORY"
+    },
+    {
+      "memory_limit": 140,
+      "ids_found": false,
+      "ids_cost": null,
+      "ids_peak_memory": 26,
+      "ids_reason": "node_limit",
+      "astar_found": true,
+      "astar_cost": 39.0,
+      "astar_peak_memory": 122,
+      "astar_reason": "goal",
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-MEMORY"
+    }
+  ],
+  "benchmark_ci95": [
+    {
+      "algorithm": "BFS",
+      "solved": 3,
+      "total_scenarios": 21,
+      "cost_mean": 62.25,
+      "cost_ci95": 20.52,
+      "nodes_mean": 11461.29,
+      "nodes_ci95": 788.68,
+      "runtime_mean_ms": 59.13,
+      "runtime_ci95_ms": 5.15,
+      "memory_mean": 14798.86,
+      "memory_ci95": 1000.5,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BENCHMARK-CI95"
+    },
+    {
+      "algorithm": "UCS",
+      "solved": 3,
+      "total_scenarios": 21,
+      "cost_mean": 53.75,
+      "cost_ci95": 9.7,
+      "nodes_mean": 11357.81,
+      "nodes_ci95": 815.74,
+      "runtime_mean_ms": 81.13,
+      "runtime_ci95_ms": 7.19,
+      "memory_mean": 15164.24,
+      "memory_ci95": 965.06,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BENCHMARK-CI95"
+    },
+    {
+      "algorithm": "DLS",
+      "solved": 0,
+      "total_scenarios": 21,
+      "cost_mean": 0.0,
+      "cost_ci95": 0.0,
+      "nodes_mean": 4000.0,
+      "nodes_ci95": 0.0,
+      "runtime_mean_ms": 10.01,
+      "runtime_ci95_ms": 0.3,
+      "memory_mean": 48.1,
+      "memory_ci95": 1.59,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BENCHMARK-CI95"
+    },
+    {
+      "algorithm": "IDS",
+      "solved": 0,
+      "total_scenarios": 21,
+      "cost_mean": 0.0,
+      "cost_ci95": 0.0,
+      "nodes_mean": 4000.0,
+      "nodes_ci95": 0.0,
+      "runtime_mean_ms": 10.23,
+      "runtime_ci95_ms": 0.43,
+      "memory_mean": 17.05,
+      "memory_ci95": 0.68,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BENCHMARK-CI95"
+    },
+    {
+      "algorithm": "Greedy (HK-TC)",
+      "solved": 21,
+      "total_scenarios": 21,
+      "cost_mean": 90.77,
+      "cost_ci95": 8.5,
+      "nodes_mean": 57.05,
+      "nodes_ci95": 27.22,
+      "runtime_mean_ms": 1.54,
+      "runtime_ci95_ms": 0.57,
+      "memory_mean": 244.48,
+      "memory_ci95": 85.03,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BENCHMARK-CI95"
+    },
+    {
+      "algorithm": "A* (HK-TC)",
+      "solved": 21,
+      "total_scenarios": 21,
+      "cost_mean": 81.18,
+      "cost_ci95": 7.27,
+      "nodes_mean": 292.9,
+      "nodes_ci95": 129.72,
+      "runtime_mean_ms": 5.83,
+      "runtime_ci95_ms": 2.34,
+      "memory_mean": 904.71,
+      "memory_ci95": 318.81,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-BENCHMARK-CI95"
+    }
+  ],
+  "ablation": [
+    {
+      "variant": "Custom Full (HK-TC)",
+      "description": "Held-Karp DP + fuel detour + cold-chain decay bounds",
+      "solved": false,
+      "cost": null,
+      "nodes_expanded": 66580,
+      "runtime_ms": 707.344,
+      "peak_memory": 76898,
+      "node_reduction_pct": 16.8,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-ABLATION"
+    },
+    {
+      "variant": "Ablation A: No Twist Terms",
+      "description": "Held-Karp DP only (fuel & decay bounds removed)",
+      "solved": false,
+      "cost": null,
+      "nodes_expanded": 80000,
+      "runtime_ms": 1078.326,
+      "peak_memory": 87445,
+      "node_reduction_pct": 0.0,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-ABLATION"
+    },
+    {
+      "variant": "Ablation B: No Held-Karp",
+      "description": "Max-single-stop directed bound + twist bounds",
+      "solved": false,
+      "cost": null,
+      "nodes_expanded": 66580,
+      "runtime_ms": 1110.456,
+      "peak_memory": 76949,
+      "node_reduction_pct": 16.8,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-ABLATION"
+    },
+    {
+      "variant": "Baseline: Farthest Stop",
+      "description": "Cheapest-terrain scaled L1 to farthest remaining stop",
+      "solved": false,
+      "cost": null,
+      "nodes_expanded": 80000,
+      "runtime_ms": 769.713,
+      "peak_memory": 86014,
+      "node_reduction_pct": 0.0,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-ABLATION"
+    },
+    {
+      "variant": "Baseline: Scaled Manhattan",
+      "description": "Cheapest-terrain scaled L1 to nearest remaining stop",
+      "solved": false,
+      "cost": null,
+      "nodes_expanded": 80000,
+      "runtime_ms": 752.222,
+      "peak_memory": 85339,
+      "node_reduction_pct": 0.0,
+      "stamp": "CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-ABLATION"
+    }
+  ]
+}

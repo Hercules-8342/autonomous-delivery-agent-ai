@@ -1,0 +1,6 @@
+variant,description,solved,cost,nodes_expanded,runtime_ms,peak_memory,node_reduction_pct,stamp
+Custom Full (HK-TC),Held-Karp DP + fuel detour + cold-chain decay bounds,False,,66580,707.344,76898,16.8,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-ABLATION"
+Ablation A: No Twist Terms,Held-Karp DP only (fuel & decay bounds removed),False,,80000,1078.326,87445,0.0,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-ABLATION"
+Ablation B: No Held-Karp,Max-single-stop directed bound + twist bounds,False,,66580,1110.456,76949,16.8,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-ABLATION"
+Baseline: Farthest Stop,Cheapest-terrain scaled L1 to farthest remaining stop,False,,80000,769.713,86014,0.0,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-ABLATION"
+Baseline: Scaled Manhattan,Cheapest-terrain scaled L1 to nearest remaining stop,False,,80000,752.222,85339,0.0,"CS-370 OEL | Author 1 (000001), Author 2 (000002) | Seed 1756574743 | CFG-680DFA | TABLE-ABLATION"
